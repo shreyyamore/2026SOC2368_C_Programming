@@ -1,3 +1,4 @@
+// To write a C program to read two matrices of the same order, perform matrix addition, and display the resultant matrix using a two-dimensional array. 
 #include <stdio.h>
 		int main() {
 		int A[10][10], B[10][10], C[10][10];
